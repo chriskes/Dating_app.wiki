@@ -1,1 +1,1 @@
-Welcome to the Dating_app wiki!
+Welcome to the wiki of Harty! The dating app for Artists and creative minds alike.
