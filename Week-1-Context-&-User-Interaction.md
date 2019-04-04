@@ -36,7 +36,24 @@ De users zijn op zoek naar serieuzere dates. Als het klikt dan een wat langere r
 # Persona
 ![Persona](https://img.rtvoost.nl/T3/190696.jpg)
 _Bron: rtvoost.nl_
+### Ricky Geelen
+Ricky is een aspirerend kunstenaar, 26 jaar oud, en afgestudeerd aan het HKU. Hij werkt nu voornamelijk voor zichzelf. De schilderijen verkoopt hij op zijn eigen website of via een handelaar. Natuurlijk verdient dat nog niet de kost dus werkt hij nog een paar dagen bij een callcenter. Toen die nog studeerde had hij nog een grote kring van gelijkgestemde creatievelingen om zich heen, nu is dat wat minder. Ricky zou graag wat meer in contact willen komen met andere kunstenaars, is het voor iets gezelligs of voor een gezellige date, dat maakt Ricky niet uit. 
 
+### Devices
+Ricky gebruikt vaak zijn laptop en smartphone. Vaak voor kleinere dingen pakt hij zijn smartphone om iets op te zoeken. Heeft een beetje een afkeer gekregen voor Tinder, vindt het meer een vleeskeuring dan een platform om leuke mensen te ontmoeten. 
+
+### User Intentions
+Op zoek naar een date, als het klikt iets serieuzers/langer. 
+Nieuwe mensen ontmoeten. 
+
+### User search
+Man die opzoek is naar vrouw
+
+### User actions
+Registreren
+Profiel aanmaken en aanvullen
+Zoeken
+Chatten
 
 # Moodboard
 
