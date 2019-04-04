@@ -54,7 +54,6 @@ Registreren
 Profiel aanmaken en aanvullen
 Zoeken
 Chatten
-
 # Moodboard
-
+![Moodboard](https://raw.githubusercontent.com/chriskes/Dating_app/master/project/Moodboard.jpg)
 # Design specification
